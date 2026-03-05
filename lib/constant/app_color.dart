@@ -3,15 +3,15 @@ import 'package:flutter/material.dart';
 class AppColor {
   static const LinearGradient primaryGradient = LinearGradient(
     colors: [Color(0xFF0200A4), Color(0xFFFF7777)],
-    begin: AlignmentGeometry.bottomLeft,
+    begin: Alignment.bottomLeft,
   );
   static const LinearGradient loadGradient = LinearGradient(
     colors: [Color(0xFFFF4A91), Color(0xFFFF7777), Color.fromARGB(255, 86, 85, 155)],
-    end: AlignmentGeometry.centerRight,
+    end: Alignment.centerRight,
   );
   static const LinearGradient greyGradient = LinearGradient(
     colors: [Color.fromARGB(255, 210, 208, 208), Color.fromARGB(255, 216, 216, 216)],
-    begin: AlignmentGeometry.center,
+    begin: Alignment.center,
   );
   static const primary = Color(0xFF0200A4);
   static const transparent = Colors.transparent;
